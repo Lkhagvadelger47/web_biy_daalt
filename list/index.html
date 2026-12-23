@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grocery Bud</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   
+</head>
+<body class="bg-slate-100 min-h-screen flex items-start justify-center pt-20 px-4">
+    
+    <div class="bg-white w-full max-w-md rounded-lg shadow-md p-8">
+        <h2 class="text-2xl font-bold text-center text-slate-900 mb-6">Grocery Bud</h2>
+
+        <form id="form" class="flex mb-6">
+            <input type="text" id="input" placeholder="end bicne uu" class="w-full bg-slate-100 px-4 py-2 rounded-l-md outline-none focus:ring-2 focus:ring-blue-500">
+            <button type="submit" id="submit-btn" class="bg-sky-200 hover:bg-sky-500 hover:text-white px-5 py-2 rounded-r-md font-medium transition">
+                Submit
+            </button>
+        </form>
+        
+        <div id="list" class="space-y-3 mb-6"></div>
+
+        <button id="clear-btn" class="hidden block mx-auto text-sm text-red-500 hover:text-red-700 tracking-widest">
+            Clear Items
+        </button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
