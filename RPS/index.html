@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rock Paper Scissors</title>
+  
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#24272E] text-white font-sans min-h-screen flex flex-col">
+
+  <header class="bg-white text-[#24272E] py-5 text-center shadow-md">
+    <h1 class="text-3xl font-extrabold tracking-wider">
+      Rock Paper Scissors
+    </h1>
+  </header>
+
+  <main class="flex-1 flex flex-col items-center justify-center px-4 py-8">
+
+    <div class="relative border-4 border-white rounded-md w-56 py-4 text-center text-4xl font-bold mb-8">
+      <div class="bg-[#E2584D] text-white text-xs uppercase px-2 py-0.5 rounded absolute top-1/2 -translate-y-1/2 -left-6">
+        USER
+      </div>
+      <div class="bg-[#E2584D] text-white text-xs uppercase px-2 py-0.5 rounded absolute top-1/2 -translate-y-1/2 -right-6">
+        COMP
+      </div>
+      <span id="user-score">0</span>:<span id="computer-score">0</span>
+    </div>
+
+    <div id="result-area" class="text-center mb-10 min-h-[110px] flex flex-col items-center justify-center">
+      <p class="text-2xl sm:text-3xl font-bold text-slate-300">
+        Make your move!
+      </p>
+    </div>
+
+    <div class="flex justify-center gap-6 sm:gap-10 mb-8">
+      <button id="r" class="choice w-24 h-24 sm:w-28 sm:h-28 rounded-full border-4 border-white flex items-center justify-center text-5xl hover:bg-[#1b1d23] transition-all duration-300 cursor-pointer">
+        ✊
+      </button>
+      <button id="p" class="choice w-24 h-24 sm:w-28 sm:h-28 rounded-full border-4 border-white flex items-center justify-center text-5xl hover:bg-[#1b1d23] transition-all duration-300 cursor-pointer">
+        ✋
+      </button>
+      <button id="s" class="choice w-24 h-24 sm:w-28 sm:h-28 rounded-full border-4 border-white flex items-center justify-center text-5xl hover:bg-[#1b1d23] transition-all duration-300 cursor-pointer">
+        ✌️
+      </button>
+    </div>
+
+    <p class="text-lg font-bold tracking-wide text-slate-300">
+      Make your move.
+    </p>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
