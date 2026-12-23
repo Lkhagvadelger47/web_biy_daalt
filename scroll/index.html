@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="mn" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scroll Project</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+</head>
+<body class="bg-[#f1f5f8] text-slate-800 font-sans relative">
+
+    <header id="home" class="relative min-h-screen flex flex-col justify-between overflow-hidden">
+    
+        <img 
+            src="image/gol.PNG" 
+            alt="Арын зураг" 
+            class="absolute inset-0 w-full h-full object-cover -z-20"
+        />
+
+        <div class="absolute inset-0 bg-gradient-to-b from-[#3fd0d4]/40 to-black/70 -z-10"></div>
+
+        <nav id="nav" class="w-full z-40 transition-all duration-300 bg-white lg:bg-transparent">
+            <div class="max-w-[1170px] mx-auto px-6 py-4 lg:flex lg:items-center lg:justify-between">
+        
+        
+                <div class="flex items-center justify-between">
+                    <a href="#home" class="font-extrabold text-xl tracking-widest border-2 border-slate-800 lg:border-current px-2 py-0.5 nav-logo text-slate-800 lg:text-white">
+                        CODING
+                    </a>
+                    <button id="nav-toggle" class="lg:hidden text-2xl text-slate-800 hover:text-[#40cfd4] cursor-pointer">
+                        ☰
+                    </button>
+                </div>
+
+                <div id="links-container" class="h-0 overflow-hidden transition-all duration-300 lg:!h-auto">
+                    <ul id="links" class="flex flex-col lg:flex-row gap-4 lg:gap-8 pt-4 lg:pt-0 text-lg font-medium tracking-wider">
+                        <li>
+                            <a href="#home" class="scroll-link block py-1 text-slate-600 lg:text-white hover:text-[#40cfd4] transition-colors">
+                                Home
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#about" class="scroll-link block py-1 text-slate-600 lg:text-white hover:text-[#40cfd4] transition-colors">
+                                About
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#services" class="scroll-link block py-1 text-slate-600 lg:text-white hover:text-[#40cfd4] transition-colors">
+                                Services
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#tours" class="scroll-link block py-1 text-slate-600 lg:text-white hover:text-[#40cfd4] transition-colors">
+                                Tours
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+
+        <div class="my-auto text-center text-white px-4 max-w-[800px] mx-auto">
+            <h1 class="text-4xl sm:text-6xl font-bold uppercase tracking-wider mb-4">
+                SCROLL PROJECT
+            </h1>
+            <p class="text-sm sm:text-base text-slate-200 leading-relaxed mb-8 max-w-[600px] mx-auto">
+                Lorem ipsum dolor sit amet consectetur, adipisicing elit. Quas eos neque sunt in? Id, necessitatibus quos quisquam distinctio laudantium fugiat?
+            </p>
+            <a href="#tours" class="scroll-link inline-block px-6 py-2.5 border-2 border-white text-white uppercase tracking-[0.2em] text-sm hover:bg-white hover:text-[#40cfd4] transition-colors duration-300">
+                EXPLORE TOURS
+            </a>
+        </div>
+
+        <div></div>
+    </header>
+
+    <section id="about" class="min-h-[80vh] py-16 px-4 bg-[#f1f5f8]">
+        <div class="max-w-[1170px] mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold uppercase tracking-wider text-slate-800">
+                ABOUT <span class="text-[#40cfd4]">US</span>
+            </h2>
+        </div>
+    </section>
+
+    <section id="services" class="min-h-[80vh] py-16 px-4 bg-white">
+        <div class="max-w-[1170px] mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold uppercase tracking-wider text-slate-800">
+                OUR <span class="text-[#40cfd4]">SERVICES</span>
+            </h2>
+        </div>
+    </section>
+
+    <section id="tours" class="min-h-[80vh] py-16 px-4 bg-[#f1f5f8]">
+        <div class="max-w-[1170px] mx-auto text-center">
+            <h2 class="text-3xl sm:text-4xl font-bold uppercase tracking-wider text-slate-800">
+                FEATURED <span class="text-[#40cfd4]">TOURS</span>
+            </h2>
+        </div>
+    </section>
+  
+    <footer class="bg-[#102a42] text-white py-12 px-4 text-center">
+        <p class="tracking-widest text-sm">
+            Copyright © Backroads Travel Tours Company <span id="date"></span>. All Rights Reserved
+        </p>
+    </footer>
+
+    <a href="#home" id="top-link" class="scroll-link fixed bottom-8 right-8 w-10 h-10 bg-[#40cfd4] text-white rounded-lg flex items-center justify-center text-xl font-bold shadow-lg opacity-0 pointer-events-none transition-all duration-300 animate-bounce">
+        ↑
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
