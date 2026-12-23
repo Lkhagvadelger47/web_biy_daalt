@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Our Reviews</title>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#f1f5f8] text-slate-800 font-sans min-h-screen flex items-center justify-center px-4 py-12">
+
+    <main class="w-full max-w-[620px] mx-auto">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold tracking-wider text-slate-900">
+                Our Reviews
+            </h2>
+            <div class="w-20 h-1 bg-[#49a6e9] mx-auto mt-3"></div>
+        </div>
+
+        <article class="bg-white rounded-lg shadow-lg px-8 py-10 text-center">
+      
+            <div class="relative w-36 h-36 mx-auto mb-6">
+                <div class="w-full h-full rounded-full bg-[#49a6e9] translate-x-2 -translate-y-1"></div>
+                <!-- Хэрэглэгчийн зураг -->
+                <img 
+                    id="person-img" 
+                    
+                    alt="User photo" 
+                    class="w-full h-full object-cover rounded-full absolute top-0 left-0"
+                />
+                <span class="w-10 h-10 rounded-full bg-[#49a6e9] text-white font-serif text-3xl flex items-center justify-center absolute top-0 left-0 pt-3">
+                    ”
+                </span>
+            </div>
+
+            <h4 id="author" class="text-lg font-bold tracking-[0.2em] text-slate-800">
+                Susan Smith
+            </h4>
+            <p id="job" class="text-xs font-semibold uppercase tracking-widest text-[#49a6e9] mt-1 mb-4">
+                WEB DEVELOPER
+            </p>
+
+            <p id="info" class="text-slate-500 leading-relaxed mb-6">
+                I'm baby meggings twee health goth +1. Bicycle rights tumeric chartreuse before they sold out chambray pop-up. Shaman humblebrag pickled coloring book salvia hoodie, cold-pressed four dollar toast everyday carry
+            </p>
+
+            <div class="flex justify-center gap-6 mb-4">
+                <button id="prev-btn" class="text-3xl font-bold text-[#8bcbf9] hover:text-[#49a6e9] transition-colors duration-200 cursor-pointer">
+                    ‹
+                </button>
+                <button id="next-btn" class="text-3xl font-bold text-[#8bcbf9] hover:text-[#49a6e9] transition-colors duration-200 cursor-pointer">
+                    ›
+                </button>
+            </div>
+
+            <button id="random-btn" class="px-4 py-1 text-sm text-[#49a6e9] bg-sky-50 border border-[#49a6e9] rounded-md hover:bg-[#49a6e9] hover:text-white transition-colors duration-300 cursor-pointer">
+                Surprise Me
+            </button>
+
+        </article>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
