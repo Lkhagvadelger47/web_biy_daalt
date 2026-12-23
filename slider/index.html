@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Image Slider</title>
+ 
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-[#f1f5f8] text-slate-800 font-sans min-h-screen flex flex-col items-center justify-center px-4">
+
+ 
+  <h1 class="text-2xl sm:text-4xl font-bold text-slate-900 mb-8 text-center">
+    Image slider
+  </h1>
+
+  
+  <div class="relative w-full max-w-[750px] h-[280px] sm:h-[360px] border-4 border-[#49a6e9] rounded-lg overflow-hidden shadow-lg bg-slate-200">
+    
+    <!-- 1 -->
+    <div class="slide absolute inset-0 w-full h-full transition-transform duration-500 ease-in-out">
+      <img 
+        src="image/boortsog.PNG" 
+        alt="Зураг 1" 
+        class="w-full h-full object-cover"
+      />
+      <h2 class="absolute inset-0 flex items-center justify-center text-white text-6xl font-bold drop-shadow-md">
+        1
+      </h2>
+    </div>
+
+    <!-- 2 -->
+    <div class="slide absolute inset-0 w-full h-full transition-transform duration-500 ease-in-out">
+      <img 
+        src="image/tsuivan.PNG" 
+        alt="Зураг 2" 
+        class="w-full h-full object-cover"
+      />
+      <h2 class="absolute inset-0 flex items-center justify-center text-white text-6xl font-bold drop-shadow-md">
+        2
+      </h2>
+    </div>
+
+    <!-- 3 -->
+    <div class="slide absolute inset-0 w-full h-full transition-transform duration-500 ease-in-out">
+      <img 
+        src="image/buuz.PNG" 
+        alt="Зураг 3" 
+        class="w-full h-full object-cover"
+      />
+      <h2 class="absolute inset-0 flex items-center justify-center text-white text-6xl font-bold drop-shadow-md">
+        3
+      </h2>
+    </div>
+
+    <!-- 4 -->
+    <div class="slide absolute inset-0 w-full h-full transition-transform duration-500 ease-in-out">
+      <img 
+        src="image/huushuur.PNG" 
+        alt="Зураг 4" 
+        class="w-full h-full object-cover"
+      />
+      <h2 class="absolute inset-0 flex items-center justify-center text-white text-6xl font-bold drop-shadow-md">
+        4
+      </h2>
+    </div>
+
+  </div>
+
+  <div class="flex justify-center gap-6 mt-5">
+    <button id="prev-btn" type="button" class="text-xl tracking-widest text-slate-500 hover:text-slate-900 transition-colors cursor-pointer">
+      Өмнөх
+    </button>
+    <button id="next-btn" type="button" class="text-xl tracking-widest text-slate-500 hover:text-slate-900 transition-colors cursor-pointer">
+      Дараах
+    </button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
